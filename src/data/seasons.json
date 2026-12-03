@@ -1,0 +1,965 @@
+{
+  "_comment": "Doğrulanacak: Antalya İl Tarım ve Orman Müdürlüğü / Antalya Ticaret Borsası verileriyle kontrol edilmeli",
+  "months": [
+    {
+      "index": 0,
+      "id": "ocak",
+      "season": "winter",
+      "name": { "tr": "Ocak", "en": "January" },
+      "shortName": { "tr": "Oca", "en": "Jan" },
+      "seasonLabel": { "tr": "Kış · Narenciye Dönemi", "en": "Winter · Citrus Season" },
+      "items": [
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Portakal ve Mandalina", "en": "Orange and Mandarin" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Antalya bahçelerinde kış aylarında açık tarla hasadının yoğunlaştığı narenciye çeşitleridir.",
+            "en": "Citrus varieties harvested in open orchards across Antalya during the winter months."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Avokado", "en": "Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Alanya ve Gazipaşa hattında sonbahardan kışa uzanan hasat döneminde tezgâhlarda yer alır.",
+            "en": "Harvested along the Alanya and Gazipaşa coast from autumn into mid-winter."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Ispanak ve Kış Yeşillikleri", "en": "Spinach and Winter Greens" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Ilıman kış iklimi sayesinde açık alanda taze yapraklı sebzeler kolaylıkla yetişir.",
+            "en": "Mild winter weather allows fresh leafy greens to grow in open fields."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Antalya'daki örtü altı seralarda kış boyunca düzenli olarak üretilir.",
+            "en": "Cultivated steadily throughout winter in Antalya's greenhouses."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Örtü altı üretimi sayesinde kış aylarında da yerel pazarlarda bulunabilir.",
+            "en": "Available in local markets during winter through greenhouse cultivation."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Doğu Antalya ilçelerindeki tropik seralarda yılın büyük bölümünde hasat edilir.",
+            "en": "Harvested for most of the year in tropical greenhouses east of Antalya."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "subat",
+      "season": "winter",
+      "name": { "tr": "Şubat", "en": "February" },
+      "shortName": { "tr": "Şub", "en": "Feb" },
+      "seasonLabel": { "tr": "Kış · Geç Narenciye", "en": "Winter · Late Citrus" },
+      "items": [
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Limon ve Geç Portakal", "en": "Lemon and Late Orange" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Kış sonuna doğru ağaçta olgunlaşan geç hasat narenciye türleri öne çıkar.",
+            "en": "Late-ripening citrus varieties remain prominent toward the end of winter."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Avokado", "en": "Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Geç olgunlaşan çeşitlerin hasadı şubat ayında da sürer.",
+            "en": "Later-maturing avocado varieties continue to be harvested in February."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Roka, Marul ve Tere", "en": "Arugula, Lettuce and Cress" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Kıyı şeridindeki serin havalarda açık alan yeşillikleri tazeliğini korur.",
+            "en": "Cool coastal temperatures support crisp open-field salad greens."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Sera üretimiyle şubat ayında da tezgâhlarda yer almaya devam eder.",
+            "en": "Continues to appear at local markets via greenhouse farming."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Tatlı Biber", "en": "Sweet Pepper" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Antalya seralarında yıl boyu yetiştirilen temel sebzeler arasındadır.",
+            "en": "One of the staple vegetables grown year-round in Antalya greenhouses."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Örtü altı tropik bahçelerden kış boyunca temin edilebilir.",
+            "en": "Supplied throughout winter from protected tropical plantations."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "mart",
+      "season": "spring",
+      "name": { "tr": "Mart", "en": "March" },
+      "shortName": { "tr": "Mar", "en": "Mar" },
+      "seasonLabel": { "tr": "İlkbahar · Geçiş Ayı", "en": "Spring · Early Transition" },
+      "items": [
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Taze Yeşillikler ve Semizotu", "en": "Fresh Greens and Purslane" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "İlkbahar yağışlarıyla birlikte taze otlar ve salata yeşillikleri çeşitlenir.",
+            "en": "Spring rains bring wider variety to open-field herbs and salad greens."
+          },
+          "verified": false
+        },
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Valencia Portakal ve Limon", "en": "Valencia Orange and Lemon" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Baharın ilk haftalarında geç dönem narenciye hasadı devam eder.",
+            "en": "Late-season citrus harvests carry on into the opening weeks of spring."
+          },
+          "verified": false
+        },
+        {
+          "id": "cilek",
+          "icon": "cilek",
+          "ad": { "tr": "Erkenci Çilek", "en": "Early Strawberry" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Ilıman kıyı kesimlerinde örtü altı çilek hasadı martla birlikte hızlanır.",
+            "en": "Protected coastal strawberry harvests pick up pace during March."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Sera üretimi bahar boyunca kesintisiz sürer.",
+            "en": "Greenhouse tomato production continues steadily through spring."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "İlkbahar geçişinde örtü altı tarımla taze olarak sunulur.",
+            "en": "Provided fresh from greenhouses during the spring transition."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Tropik sera üretimi sayesinde yılın her döneminde bulunur.",
+            "en": "Available year-round thanks to protected tropical cultivation."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "nisan",
+      "season": "spring",
+      "name": { "tr": "Nisan", "en": "April" },
+      "shortName": { "tr": "Nis", "en": "Apr" },
+      "seasonLabel": { "tr": "İlkbahar · Bahar Hasadı", "en": "Spring · Fresh Harvest" },
+      "items": [
+        {
+          "id": "cilek",
+          "icon": "cilek",
+          "ad": { "tr": "Çilek", "en": "Strawberry" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Antalya'da açık alan ve alçak tünel çileklerinin yoğunlaştığı aydır.",
+            "en": "A peak month for fresh coastal strawberries in Antalya."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Bahar Yeşillikleri ve Taze Otlar", "en": "Spring Greens and Herbs" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Dereotu, nane, maydanoz ve marul çeşitleri açık tarlalarda bolca yetişir.",
+            "en": "Dill, mint, parsley, and crisp lettuces flourish in open fields."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Güneş süresinin artmasıyla sera domateslerinin hasadı hızlanır.",
+            "en": "Longer daylight hours boost greenhouse tomato harvests."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "İlkbahar boyunca seralardan günlük hasatla tezgâhlara gelir.",
+            "en": "Harvested daily from greenhouses throughout spring."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Sivri ve Çarliston Biber", "en": "Pointed Green Peppers" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Örtü altı bahar üretiminde sık görülen biber çeşitleridir.",
+            "en": "Commonly grown in protected spring greenhouses."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Akdeniz iklimli seralarda yıl boyu üretimi devam eder.",
+            "en": "Year-round cultivation continues in Mediterranean greenhouses."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "mayis",
+      "season": "spring",
+      "name": { "tr": "Mayıs", "en": "May" },
+      "shortName": { "tr": "May", "en": "May" },
+      "seasonLabel": { "tr": "İlkbahar · Erken Yaz", "en": "Spring · Late Spring" },
+      "items": [
+        {
+          "id": "cilek",
+          "icon": "cilek",
+          "ad": { "tr": "Çilek", "en": "Strawberry" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Açık tarla çileklerinin kokusu ve verimi mayıs ayında zirveye yaklaşır.",
+            "en": "Open-field strawberries reach full seasonal abundance in May."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Semizotu ve Asma Yaprağı", "en": "Purslane and Vine Leaves" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Sıcakların artmasıyla semizotu ve taze yapraklar açık alanda bollaşır.",
+            "en": "Warmer days bring abundant open-field purslane and tender leaves."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Açık tarla sezonuna geçilmeden önce sera ürünleri tezgâhları doldurur.",
+            "en": "Greenhouse tomatoes fill markets ahead of the summer field season."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Mayıs sonunda yayla ve açık tarla hasadına doğru geçiş başlar.",
+            "en": "Production begins shifting toward open fields by late May."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Biber Çeşitleri", "en": "Pepper Varieties" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Sera üretimi sayesinde taze biber çeşitleri düzenli olarak bulunur.",
+            "en": "Greenhouse farming keeps fresh peppers widely available."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Tropik üretim alanlarından mayıs ayında da taze hasat yapılır.",
+            "en": "Freshly harvested in May from local tropical growing areas."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "haziran",
+      "season": "summer",
+      "name": { "tr": "Haziran", "en": "June" },
+      "shortName": { "tr": "Haz", "en": "Jun" },
+      "seasonLabel": { "tr": "Yaz · Tarla Başlangıcı", "en": "Summer · Early Field Season" },
+      "items": [
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Tarla Domatesi", "en": "Field Tomato" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Haziranla birlikte açık tarlada olgunlaşan yaz domatesleri tezgâhlara çıkar.",
+            "en": "Sun-ripened open-field tomatoes begin arriving in June."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Açık Tarla Salatalığı", "en": "Field Cucumber" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Yaz aylarında açık tarla ve yayla üretiminden gelen salatalıklar öne çıkar.",
+            "en": "Open-field and highland cucumbers lead summer market stalls."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Yeşil ve Dolmalık Biber", "en": "Green and Bell Peppers" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Sıcak yaz günlerinde açık tarla biber hasadı başlar.",
+            "en": "Warm summer days mark the start of open-field pepper harvests."
+          },
+          "verified": false
+        },
+        {
+          "id": "cilek",
+          "icon": "cilek",
+          "ad": { "tr": "Yayla Çileği", "en": "Highland Strawberry" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Antalya'nın yüksek yaylalarında açık alanda çilek hasadı haziranda sürer.",
+            "en": "Highland open-field strawberries continue into June."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Fesleğen ve Semizotu", "en": "Basil and Purslane" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Yaz sofralarının kokulu taze otları açık bahçelerde yetişir.",
+            "en": "Fragrant summer herbs grow abundantly in open gardens."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Yıl boyu süren tropik üretim yaz aylarında da devam eder.",
+            "en": "Year-round tropical production continues through summer."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "temmuz",
+      "season": "summer",
+      "name": { "tr": "Temmuz", "en": "July" },
+      "shortName": { "tr": "Tem", "en": "Jul" },
+      "seasonLabel": { "tr": "Yaz · Tarla Zirvesi", "en": "Summer · Field Peak" },
+      "items": [
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Tarla ve Yayla Domatesi", "en": "Field & Highland Tomato" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Temmuz sıcağında hem kıyı hem yayla tarlalarından gelen domatesler bollaşır.",
+            "en": "Highland and lowland field tomatoes peak in July sunshine."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Kırmızı Kapya ve Yeşil Biber", "en": "Red Kapia & Green Peppers" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Açık tarlada olgunlaşan renkli biber çeşitleri yazın ortasında en bol halindedir.",
+            "en": "Colorful open-field peppers reach mid-summer abundance."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Yayla Salatalığı", "en": "Highland Cucumber" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Serin yayla bölgelerinden taze salatalık sevkiyatı temmuzda yoğunlaşır.",
+            "en": "Fresh deliveries from cooler highland fields peak in July."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Taze Otlar ve Salata Yeşillikleri", "en": "Fresh Herbs & Greens" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Yüksek yaz sıcaklarında hassas yeşillikler gölgeli alan ve seralarda korunur.",
+            "en": "Tender salad greens are grown under shade or in greenhouses in peak heat."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Tropik üretim tesislerinden yaz boyunca temin edilebilir.",
+            "en": "Available throughout summer from local tropical groves."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "agustos",
+      "season": "summer",
+      "name": { "tr": "Ağustos", "en": "August" },
+      "shortName": { "tr": "Ağu", "en": "Aug" },
+      "seasonLabel": { "tr": "Yaz · Hasat Devamı", "en": "Summer · Late Summer Fields" },
+      "items": [
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Yayla Domatesi", "en": "Highland Tomato" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Elmalı ve Korkuteli gibi yayla bölgelerinin açık tarla domatesleri öne çıkar.",
+            "en": "Open-field tomatoes from Antalya's highland districts take center stage."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Kapya ve Sivri Biber", "en": "Kapia and Pointed Peppers" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Ağustos ayında açık tarla biber hasadı yüksek verimle sürer.",
+            "en": "Open-field pepper harvests continue strongly through August."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Yayla Salatalığı", "en": "Highland Cucumber" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Yüksek rakımlı tarlalardan gelen taze ürünler ağustosta devam eder.",
+            "en": "Fresh cucumbers from higher-elevation fields continue through August."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Yeşillikler", "en": "Leafy Greens" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Gölgeleme ve örtü altı yöntemleriyle yaz sonunda da bulunur.",
+            "en": "Maintained through late summer using shaded and greenhouse plots."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Yıl boyu tropik hasat döngüsü ağustosta da sürer.",
+            "en": "Year-round tropical harvest cycle continues in August."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "eylul",
+      "season": "autumn",
+      "name": { "tr": "Eylül", "en": "September" },
+      "shortName": { "tr": "Eyl", "en": "Sep" },
+      "seasonLabel": { "tr": "Sonbahar · Geçiş", "en": "Autumn · Early Transition" },
+      "items": [
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Geç Yaz Tarla Domatesi", "en": "Late-Summer Field Tomato" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Sonbaharın ilk haftalarında yayla açık tarla domatesleri hâlâ tazedir.",
+            "en": "Highland open-field tomatoes remain fresh in early autumn."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Kapya ve Tarla Biberi", "en": "Kapia and Field Peppers" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Eylül, açık tarla kapya biberlerinin en yaygın görüldüğü dönemlerdendir.",
+            "en": "September is one of the prime weeks for open-field kapia peppers."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Erkenci Avokado", "en": "Early-Season Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Antalya doğu kıyılarında erkenci avokado çeşitlerinin hasadı başlar.",
+            "en": "Early avocado cultivars begin harvesting along Antalya's eastern coast."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Sonbaharla birlikte üretim yeniden örtü altı seralara kayar.",
+            "en": "Production shifts back into greenhouses as autumn begins."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Sonbahar Yeşillikleri", "en": "Autumn Greens" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Serinleyen akşamlarla birlikte marul ve roka üretimi artar.",
+            "en": "Cooler evenings allow lettuce and arugula plantings to expand."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Tropik seralardan yıl boyu düzenli şekilde sağlanır.",
+            "en": "Supplied consistently year-round from tropical greenhouses."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "ekim",
+      "season": "autumn",
+      "name": { "tr": "Ekim", "en": "October" },
+      "shortName": { "tr": "Eki", "en": "Oct" },
+      "seasonLabel": { "tr": "Sonbahar · Zeytin & Avokado", "en": "Autumn · Olive & Avocado" },
+      "items": [
+        {
+          "id": "zeytin",
+          "icon": "zeytin",
+          "ad": { "tr": "Zeytin", "en": "Olive" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Ekim ayı Antalya çevresindeki zeytinliklerde hasadın başladığı dönemdir.",
+            "en": "October marks the start of the olive harvest across Antalya groves."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Avokado", "en": "Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Sonbaharda olgunlaşan avokado çeşitleri yerel pazarlarda yerini alır.",
+            "en": "Autumn-maturing avocado varieties fill local market stalls."
+          },
+          "verified": false
+        },
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Erkenci Mandalina ve Limon", "en": "Early Mandarin and Lemon" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Sonbahar ortasında narenciye bahçelerinde ilk hasatlar başlar.",
+            "en": "First harvests of early mandarin and lemon begin in mid-autumn."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Taze Marul, Roka ve Maydanoz", "en": "Lettuce, Arugula and Parsley" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Ilıman ekim havası açık alan yapraklı sebzeleri için uygundur.",
+            "en": "Mild October weather suits open-field leafy greens."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Sonbahar ve kış sezonu için yeni sera hasatları devreye girer.",
+            "en": "New greenhouse tomato cycles begin for the autumn-winter season."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Antalya'nın doğu ilçelerinde yıl boyu üretimi devam eder.",
+            "en": "Year-round cultivation continues in eastern Antalya districts."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "kasim",
+      "season": "autumn",
+      "name": { "tr": "Kasım", "en": "November" },
+      "shortName": { "tr": "Kas", "en": "Nov" },
+      "seasonLabel": { "tr": "Sonbahar · Geç Hasat", "en": "Autumn · Late Harvest" },
+      "items": [
+        {
+          "id": "zeytin",
+          "icon": "zeytin",
+          "ad": { "tr": "Zeytin", "en": "Olive" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Kasım ayı sofralık ve yağlık zeytin hasadının yoğunlaştığı haftalardır.",
+            "en": "November is a peak period for table and oil olive harvesting."
+          },
+          "verified": false
+        },
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Mandalina, Portakal ve Limon", "en": "Mandarin, Orange and Lemon" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Antalya narenciye bahçelerinde ana hasat kasım ayında hız kazanır.",
+            "en": "Main citrus orchard harvests accelerate across Antalya in November."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Avokado", "en": "Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Kış öncesi dönemde açık bahçelerden taze avokado hasadı sürer.",
+            "en": "Fresh open-orchard avocado harvests continue ahead of winter."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Ispanak, Pazı ve Roka", "en": "Spinach, Chard and Arugula" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Serin kasım günleriyle birlikte koyu yapraklı sebzeler bollaşır.",
+            "en": "Cooler November days bring an abundance of leafy greens."
+          },
+          "verified": false
+        },
+        {
+          "id": "salatalik",
+          "icon": "salatalik",
+          "ad": { "tr": "Salatalık", "en": "Cucumber" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Örtü altı seralardan sonbahar boyunca düzenli olarak sunulur.",
+            "en": "Provided steadily from greenhouses throughout late autumn."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Biber Çeşitleri", "en": "Pepper Varieties" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Kış öncesi dönemde örtü altı üretimle tezgâhlarda kalır.",
+            "en": "Remains available via greenhouse cultivation ahead of winter."
+          },
+          "verified": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "aralik",
+      "season": "winter",
+      "name": { "tr": "Aralık", "en": "December" },
+      "shortName": { "tr": "Ara", "en": "Dec" },
+      "seasonLabel": { "tr": "Kış · Narenciye & Avokado", "en": "Winter · Citrus & Avocado" },
+      "items": [
+        {
+          "id": "narenciye",
+          "icon": "narenciye",
+          "ad": { "tr": "Portakal, Mandalina ve Greyfurt", "en": "Orange, Mandarin and Grapefruit" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Aralıkta Antalya narenciye çeşitlerinin tamamı açık bahçelerde olgunlaşır.",
+            "en": "All major Antalya citrus varieties ripen in open orchards in December."
+          },
+          "verified": false
+        },
+        {
+          "id": "avokado",
+          "icon": "avokado",
+          "ad": { "tr": "Avokado", "en": "Avocado" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Orta dönem avokado çeşitleri aralık ayında sıkça bulunur.",
+            "en": "Mid-season avocado varieties are widely available in December."
+          },
+          "verified": false
+        },
+        {
+          "id": "yaprak",
+          "icon": "yaprak",
+          "ad": { "tr": "Ispanak, Marul ve Tere", "en": "Spinach, Lettuce and Cress" },
+          "tur": "acik-tarla",
+          "tepeDonemi": true,
+          "kisaNot": {
+            "tr": "Kıyı Antalya'da kış yeşillikleri açık tarlada yetişmeye devam eder.",
+            "en": "Winter leafy greens continue growing outdoors along the Antalya coast."
+          },
+          "verified": false
+        },
+        {
+          "id": "domates",
+          "icon": "domates",
+          "ad": { "tr": "Domates", "en": "Tomato" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Kış döneminin örtü altı üretimiyle yerel pazarlarda yerini alır.",
+            "en": "Available in local markets through winter greenhouse production."
+          },
+          "verified": false
+        },
+        {
+          "id": "biber",
+          "icon": "biber",
+          "ad": { "tr": "Tatlı Biber", "en": "Sweet Pepper" },
+          "tur": "sera",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Seralarda yıl boyu yetiştirildiği için aralıkta da taze bulunur.",
+            "en": "Grown year-round in greenhouses and available fresh in December."
+          },
+          "verified": false
+        },
+        {
+          "id": "muz",
+          "icon": "muz",
+          "ad": { "tr": "Yerli Muz", "en": "Local Banana" },
+          "tur": "tropik",
+          "tepeDonemi": false,
+          "kisaNot": {
+            "tr": "Yıl boyu tropik sera üretimi sayesinde kış sofralarında da yer alır.",
+            "en": "Present throughout winter thanks to local tropical greenhouses."
+          },
+          "verified": false
+        }
+      ]
+    }
+  ]
+}
