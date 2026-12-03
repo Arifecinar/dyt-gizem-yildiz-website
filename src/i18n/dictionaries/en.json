@@ -51,11 +51,258 @@
       "contactCta": "Contact"
     }
   },
-  "stageShell": {
-    "badge": "Seasonal Notebook · Muratpaşa, Antalya",
-    "title": "A look at eating with the seasons, from Antalya",
-    "subtitle": "Calm, evidence-informed nutrition guidance shaped around everyday rhythms and local produce.",
-    "primaryCta": "Request Appointment",
-    "secondaryCta": "Explore Seasonal Calendar"
+  "home": {
+    "hero": {
+      "stamp": "Seasonal Notebook · Muratpaşa, Antalya",
+      "title": "A look at eating with the seasons, from Antalya",
+      "subtitle": "Individual nutrition consultancy built around calm observation, local seasonal produce, and your everyday routine—without rigid lists.",
+      "primaryCta": "Request appointment",
+      "secondaryCta": "Message on WhatsApp",
+      "illustrationAlt": "Self-drawing botanical line illustration of an olive branch, citrus, and plate on a notebook page"
+    },
+    "calendarPreview": {
+      "stamp": "This Month's Page",
+      "heading": "At Antalya markets this month",
+      "intro": "Separating open-field harvests from year-round greenhouse produce helps bring local seasonality into everyday meals."
+    },
+    "servicesOverview": {
+      "stamp": "Areas of Focus",
+      "heading": "How we can work together",
+      "intro": "Every consultancy process adapts to your life stage, daily schedule, and home kitchen.",
+      "marginLabel": "Information Note",
+      "marginText": "Session scope and details are discussed during the initial consultation. Contact us for availability and details.",
+      "allServicesCta": "Explore all services",
+      "items": [
+        {
+          "number": "01",
+          "title": "Weight Management",
+          "description": "Sustainable meal rhythms, portion awareness, and everyday structure designed around real routines instead of short-term restrictions."
+        },
+        {
+          "number": "02",
+          "title": "Pregnancy & Lactation Nutrition",
+          "description": "Practical meal planning aligned with your physician's care to support shifting needs during pregnancy and breastfeeding."
+        },
+        {
+          "number": "03",
+          "title": "Child Nutrition",
+          "description": "Pressure-free table habits, balanced school lunchbox ideas, and calm snack variety for growing children."
+        }
+      ]
+    },
+    "timeline": {
+      "stamp": "Consultation Flow",
+      "heading": "What happens in the first session?",
+      "intro": "The first session is never a judgment or a generic printout; it is a calm conversation where we map out your current routine.",
+      "marginLabel": "Preparation Note",
+      "marginText": "Having any recent lab results requested by your doctor and rough notes on 2–3 typical days of eating is plenty.",
+      "steps": [
+        {
+          "number": "Step 01",
+          "title": "Initial inquiry and scheduling",
+          "duration": "5 min",
+          "description": "Share whether you prefer an in-person session in Muratpaşa, Antalya or an online meeting via the request form or WhatsApp."
+        },
+        {
+          "number": "Step 02",
+          "title": "Daily routine and eating history",
+          "duration": "20 min",
+          "description": "We talk through sleep hours, work or school pace, food preferences, and how meals are prepared at home."
+        },
+        {
+          "number": "Step 03",
+          "title": "Review and realistic priorities",
+          "duration": "15 min",
+          "description": "Recent clinical lab reports are reviewed if available, and calm, manageable priorities are agreed upon together."
+        },
+        {
+          "number": "Step 04",
+          "title": "Personalized framework & follow-up",
+          "duration": "15 min",
+          "description": "A straightforward nutrition outline tailored to your everyday schedule is shared along with a sensible check-in rhythm."
+        }
+      ]
+    },
+    "aboutSummary": {
+      "stamp": "About the Practitioner",
+      "heading": "From a fictional notebook: Dt. Gizem Yıldız",
+      "body": "Designed as a concept portfolio for a fictional dietitian based in Muratpaşa, Antalya, this project treats nutrition guidance as a calm, season-aware dialogue shaped around daily life.",
+      "marginLabel": "Concept Disclosure",
+      "marginText": "Education and background entries are kept intentionally general as part of this fictional portfolio concept.",
+      "cta": "Read background and philosophy"
+    },
+    "blogSection": {
+      "stamp": "Notebook Entries",
+      "heading": "Recent Articles",
+      "intro": "Short informational essays on seasonal produce, balanced plates, and everyday food habits.",
+      "allPostsCta": "View all articles",
+      "readMore": "Read article"
+    },
+    "faqPreview": {
+      "stamp": "Questions",
+      "heading": "Common questions before booking",
+      "allFaqCta": "Read full FAQ",
+      "items": [
+        {
+          "question": "How long is the first session and how should I prepare?",
+          "answer": "An initial session typically lasts 45–55 minutes. No strict preparation is required—bringing any recent blood work ordered by your doctor and a general idea of your meal times is helpful."
+        },
+        {
+          "question": "Are session fees or packages listed on the website?",
+          "answer": "In keeping with healthcare informational standards, no fee tables or promotional packages appear on this site. Please contact us for details."
+        },
+        {
+          "question": "Does an online consultation differ from an in-person visit?",
+          "answer": "The assessment flow and level of care remain the same. Online sessions take place over video call and focus on your home kitchen and daily rhythm."
+        }
+      ]
+    },
+    "contactCallout": {
+      "stamp": "Contact",
+      "heading": "Leave a note for your preferred day and time",
+      "body": "Use the brief appointment request form or write via WhatsApp to inquire about in-person sessions in Muratpaşa or online appointments.",
+      "primaryCta": "Appointment Request Form",
+      "secondaryCta": "Online Consulting Details"
+    }
+  },
+  "about": {
+    "stamp": "About · Fictional Profile",
+    "title": "A calm, sustainable, season-aware approach to eating",
+    "subtitle": "Dt. Gizem Yıldız is a fictional dietitian concept offering in-person guidance in Muratpaşa, Antalya alongside online consultations.",
+    "marginLabel": "Concept Note",
+    "marginText": "Academic and career milestones on this page are fictional and illustrative for portfolio purposes.",
+    "storyHeading": "Consultancy philosophy",
+    "storyParagraphs": [
+      "Nutrition is never just numbers on a page; it is shaped by sleep schedules, work hours, shared family meals, and whatever produce is fresh in that month.",
+      "Instead of handing out rigid templates, sessions focus on practical adjustments that fit comfortably inside your own kitchen. Balance and variety take precedence over strict prohibitions.",
+      "Drawing from the Mediterranean kitchen's natural focus on vegetables, olive oil, and legumes—paired with a local seasonal calendar—makes daily meal planning quieter and clearer."
+    ],
+    "educationHeading": "Education and practice background (fictional)",
+    "educationItems": [
+      {
+        "period": "Undergraduate (Fictional)",
+        "title": "B.Sc. in Nutrition and Dietetics",
+        "detail": "Fictional foundational academic training covering clinical nutrition, maternal-child nutrition, and public health."
+      },
+      {
+        "period": "Focus Study",
+        "title": "Sustainable Habit Building & Seasonal Eating",
+        "detail": "Practice-oriented study on moving away from restrictive diet cycles toward steady everyday routines."
+      },
+      {
+        "period": "Practice",
+        "title": "Muratpaşa, Antalya & Online Consultancy",
+        "detail": "In-person consultations in Antalya alongside remote video sessions for clients across different cities."
+      }
+    ],
+    "areasHeading": "Areas of practice",
+    "areas": [
+      "Sustainable weight management for adults",
+      "Nutrition guidance during pregnancy and lactation",
+      "Preschool and school-age child nutrition",
+      "Seasonal and practical household meal planning"
+    ],
+    "cta": "Explore services"
+  },
+  "services": {
+    "stamp": "Services · Information",
+    "title": "Clear nutrition guidance across life stages",
+    "subtitle": "Consultancy scope is shaped around individual evaluation. No pricing tables, promotional packages, or outcome guarantees are listed.",
+    "marginLabel": "Fee Inquiries",
+    "marginText": "Please contact us via the inquiry form or WhatsApp for details on availability and session fees.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Weight Management",
+        "summary": "Focuses on building steady, sustainable eating habits suited to your daily routine rather than short-term restriction.",
+        "points": [
+          "Reviewing your current meal log, sleep schedule, and daily movement",
+          "Flexible planning for dining out, busy workdays, and social gatherings",
+          "Simple plate ideas anchored in seasonal vegetables and local staples"
+        ],
+        "note": "Every person's routine and health history is unique; goals are set collaboratively without unrealistic timelines."
+      },
+      {
+        "number": "02",
+        "title": "Pregnancy & Lactation Nutrition",
+        "summary": "Informative guidance tailored to changing nutritional needs throughout pregnancy and breastfeeding.",
+        "points": [
+          "Adapting meal rhythm to appetite shifts across trimesters",
+          "Practical reminders on everyday food safety and preparation",
+          "Balanced hydration and food variety planning during lactation"
+        ],
+        "note": "All guidance is aligned with the medical advice of your obstetrician."
+      },
+      {
+        "number": "03",
+        "title": "Child Nutrition",
+        "summary": "Supports balanced mealtime habits for growing children without table pressure.",
+        "points": [
+          "Age-appropriate portion awareness and shared family meals",
+          "Straightforward ideas for school lunchboxes and afternoon snacks",
+          "Patient, low-pressure exposure when introducing new foods"
+        ],
+        "note": "Pediatric consultations take growth curves and your pediatrician's follow-up as the primary reference."
+      }
+    ],
+    "ctaHeading": "Take the first step with a question",
+    "ctaPrimary": "Request Appointment",
+    "ctaSecondary": "Frequently Asked Questions"
+  },
+  "online": {
+    "stamp": "Online Consultancy",
+    "title": "Calm, structured sessions from wherever you are",
+    "subtitle": "Structured online nutrition consultancy for clients outside Antalya or those preferring remote appointments.",
+    "marginLabel": "Confidentiality",
+    "marginText": "Information shared during consultations is handled confidentially; this website itself stores no personal data on a server.",
+    "prepHeading": "How sessions work and preparation",
+    "prepCards": [
+      {
+        "title": "Session flow",
+        "description": "A private video link is shared for your scheduled slot. Sessions typically last 45–55 minutes."
+      },
+      {
+        "title": "Simple preparation",
+        "description": "A quiet space, a reliable internet connection, and digital copies of any recent lab tests are all you need."
+      },
+      {
+        "title": "Follow-up rhythm",
+        "description": "Clear summary notes are shared after the call, and check-in intervals are agreed upon together."
+      }
+    ],
+    "comparisonHeading": "In-person vs. online consultations",
+    "comparisonRows": [
+      {
+        "aspect": "Duration and depth",
+        "inPerson": "45–55 min comprehensive history and planning",
+        "online": "45–55 min video session with the same thorough review"
+      },
+      {
+        "aspect": "Setting",
+        "inPerson": "In-person office visit in Muratpaşa, Antalya",
+        "online": "Video call from your home or workspace"
+      },
+      {
+        "aspect": "Tracking",
+        "inPerson": "Standard office measurements available",
+        "online": "Self-reported measurements and everyday energy/habit notes"
+      }
+    ],
+    "comparisonHeaders": {
+      "aspect": "Aspect",
+      "inPerson": "In-Person (Antalya)",
+      "online": "Online Consultancy"
+    }
+  },
+  "blog": {
+    "stamp": "Notebook / Blog",
+    "title": "Notes on seasons, kitchens, and everyday habits",
+    "subtitle": "General informational articles. These notes do not replace medical advice or personalized clinical care.",
+    "readMore": "Read article",
+    "backToList": "Back to all articles",
+    "marginHeading": "Margin Note",
+    "progressLabel": "Reading progress",
+    "disclaimer": "This content is for general informational purposes and does not replace personalized guidance.",
+    "emptyState": "No articles have been published yet."
   }
 }

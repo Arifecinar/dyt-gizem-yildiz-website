@@ -51,11 +51,258 @@
       "contactCta": "İletişime Geç"
     }
   },
-  "stageShell": {
-    "badge": "Mevsim Defteri · Antalya Muratpaşa",
-    "title": "Mevsimle beslenmeye Antalya'dan bakış",
-    "subtitle": "Sakin, bilimsel temelli ve günlük yaşamın akışına saygılı beslenme danışmanlığı notları.",
-    "primaryCta": "Randevu Talebi",
-    "secondaryCta": "Mevsim Takvimini Gör"
+  "home": {
+    "hero": {
+      "stamp": "Mevsim Defteri · Muratpaşa, Antalya",
+      "title": "Mevsimle beslenmeye Antalya'dan bakış",
+      "subtitle": "Sert listeler yerine günlük rutininize, yerel pazarın akışına ve sakin bir gözleme dayalı bireysel beslenme danışmanlığı.",
+      "primaryCta": "Randevu talebi",
+      "secondaryCta": "WhatsApp'tan yaz",
+      "illustrationAlt": "Defter sayfası üzerinde kendini çizen zeytin dalı, narenciye ve tabak illüstrasyonu"
+    },
+    "calendarPreview": {
+      "stamp": "Bu Ayın Defter Yaprağı",
+      "heading": "Antalya tezgâhlarında bu ay",
+      "intro": "Bölgenin açık tarla hasadı ile sera üretimini birbirinden ayırarak mevsime sakin bir yerden bakıyoruz."
+    },
+    "servicesOverview": {
+      "stamp": "Çalışma Alanları",
+      "heading": "Hangi dönemlerde birlikte çalışıyoruz?",
+      "intro": "Her danışmanlık süreci kişinin yaşına, sağlık öyküsüne ve ev düzenine göre farklılaşır.",
+      "marginLabel": "Bilgilendirme Notu",
+      "marginText": "Danışmanlık içerikleri ve görüşme kapsamı ilk değerlendirmede netleşir. Ücret ve uygunluk bilgisi için iletişime geçebilirsiniz.",
+      "allServicesCta": "Tüm hizmet detayları",
+      "items": [
+        {
+          "number": "01",
+          "title": "Kilo Yönetimi",
+          "description": "Kısıtlayıcı kurallar yerine sürdürülebilir öğün düzeni, porsiyon farkındalığı ve günlük hareketle uyumlu beslenme planlaması."
+        },
+        {
+          "number": "02",
+          "title": "Gebelik ve Emzirme Dönemi Beslenmesi",
+          "description": "Anne ve bebek dönemlerinin değişen gereksinimlerine saygılı, hekim takibinizle uyumlu pratik mutfak ve öğün rehberliği."
+        },
+        {
+          "number": "03",
+          "title": "Çocuk Beslenmesi",
+          "description": "Büyüme dönemindeki çocuklar için baskısız sofra alışkanlıkları, okul çağı beslenme çantası ve ara öğün çeşitliliği."
+        }
+      ]
+    },
+    "timeline": {
+      "stamp": "Süreç Akışı",
+      "heading": "İlk görüşme nasıl geçer?",
+      "intro": "İlk buluşma bir yargılama ya da hazır liste teslimi değildir; mevcut düzeninizi sakin biçimde dinlediğimiz bir başlangıçtır.",
+      "marginLabel": "Hazırlık Notu",
+      "marginText": "Görüşme öncesinde varsa güncel kan tahlillerinizi ve 2-3 günlük sıradan beslenme düzeninizi not almanız yeterlidir.",
+      "steps": [
+        {
+          "number": "Adım 01",
+          "title": "Ön iletişim ve randevu planlaması",
+          "duration": "5 dk",
+          "description": "İletişim sayfasından veya WhatsApp üzerinden yüz yüze (Muratpaşa, Antalya) ya da online görüşme tercihinizi paylaşırsınız."
+        },
+        {
+          "number": "Adım 02",
+          "title": "Yaşam düzeni ve beslenme öyküsü",
+          "duration": "20 dk",
+          "description": "Uyku saatleri, iş veya okul temposu, sevilen ve sevilmeyen besinler ile evdeki mutfak düzeni birlikte konuşulur."
+        },
+        {
+          "number": "Adım 03",
+          "title": "Değerlendirme ve ortak hedefler",
+          "duration": "15 dk",
+          "description": "Varsa hekim tarafından istenmiş tahliller incelenir; gerçekçi, uygulanabilir ve abartısız adımlar belirlenir."
+        },
+        {
+          "number": "Adım 04",
+          "title": "Kişisel çerçeve ve takip planı",
+          "duration": "15 dk",
+          "description": "Günlük hayata uyan sade bir beslenme çerçevesi paylaşılır ve ihtiyaç duyulan takip aralıkları birlikte kararlaştırılır."
+        }
+      ]
+    },
+    "aboutSummary": {
+      "stamp": "Danışman Hakkında",
+      "heading": "Kurgusal bir not defterinden: Dyt. Gizem Yıldız",
+      "body": "Antalya Muratpaşa merkezli kurgusal bir diyetisyen portfolyosu olarak tasarlanan bu projede, beslenme danışmanlığı katı yasaklardan uzak, yerel mevsime ve kişinin kendi temposuna kulak veren bir rehberlik olarak ele alınır.",
+      "marginLabel": "Konsept Bilgisi",
+      "marginText": "Eğitim ve mesleki geçmiş bilgileri örnek portfolyo kurgusu kapsamında genel tutulmuştur.",
+      "cta": "Yaklaşımı ve özgeçmişi oku"
+    },
+    "blogSection": {
+      "stamp": "Defterden Sayfalar",
+      "heading": "Son Yazılar",
+      "intro": "Mevsim sebzeleri, dengeli tabak kurgusu ve günlük beslenme üzerine sakin okuma notları.",
+      "allPostsCta": "Tüm yazılara git",
+      "readMore": "Yazıyı oku"
+    },
+    "faqPreview": {
+      "stamp": "Sık Sorulanlar",
+      "heading": "Görüşmeler hakkında merak edilenler",
+      "allFaqCta": "Tüm soruları görüntüle",
+      "items": [
+        {
+          "question": "İlk görüşme ne kadar sürer ve nasıl hazırlanmalıyım?",
+          "answer": "İlk değerlendirme görüşmesi genellikle 45–55 dakika sürer. Öncesinde katı bir hazırlık gerekmez; varsa son aylara ait hekim tahlillerinizi ve günlük yemek saatlerinizi paylaşmanız yeterlidir."
+        },
+        {
+          "question": "Görüşme ücretleri ve paket bilgisi paylaşılıyor mu?",
+          "answer": "Sağlık alanındaki bilgilendirme ilkeleri gereği web sitemizde ücret veya paket bilgisi yer almamaktadır. Bilgi için iletişime geçebilirsiniz."
+        },
+        {
+          "question": "Online görüşme yüz yüze görüşmeden farklı mı işler?",
+          "answer": "Akış ve değerlendirme yaklaşımı aynıdır. Online görüşmede video bağlantısı üzerinden ilerlenir ve mevcut düzeniniz aynı özenle ele alınır."
+        }
+      ]
+    },
+    "contactCallout": {
+      "stamp": "İletişim",
+      "heading": "Uygun gün ve saat için not bırakın",
+      "body": "Muratpaşa'da yüz yüze ya da bulunduğunuz yerden online görüşme talebi oluşturmak için kısa formu doldurabilir veya WhatsApp üzerinden yazabilirsiniz.",
+      "primaryCta": "Randevu Talebi Formu",
+      "secondaryCta": "Online Danışmanlık Detayları"
+    }
+  },
+  "about": {
+    "stamp": "Hakkımda · Kurgusal Özgeçmiş",
+    "title": "Sakin, sürdürülebilir ve mevsime duyarlı bir beslenme yaklaşımı",
+    "subtitle": "Dyt. Gizem Yıldız, Antalya Muratpaşa'da yüz yüze ve online beslenme danışmanlığı sunan kurgusal bir diyetisyen konseptidir.",
+    "marginLabel": "Konsept Notu",
+    "marginText": "Bu sayfadaki eğitim ve kariyer başlıkları, hayali müşteri konsepti kapsamında temsili olarak hazırlanmıştır.",
+    "storyHeading": "Danışmanlık felsefesi",
+    "storyParagraphs": [
+      "Beslenme yalnızca kalori ya da gramaj hesabı değildir; uyku düzeni, iş saatleri, kültürel sofra alışkanlıkları ve bölgede o ay neyin yetiştiğiyle doğrudan ilişkilidir.",
+      "Görüşmelerde tek tip listeler dağıtmak yerine, danışanın kendi mutfağında kolayca sürdürebileceği adımlar kurulmasına öncelik verilir. Yasaklar değil, denge ve çeşitlilik merkeze alınır.",
+      "Akdeniz mutfağının sebze, zeytinyağı ve baklagil temelli doğası; mevsim takvimiyle birleştiğinde günlük yemek planlamasını sadeleştirir."
+    ],
+    "educationHeading": "Eğitim ve mesleki yaklaşım (temsili)",
+    "educationItems": [
+      {
+        "period": "Lisans (Kurgusal)",
+        "title": "Beslenme ve Diyetetik Lisans Eğitimi",
+        "detail": "Klinik beslenme, anne-çocuk beslenmesi ve toplum sağlığı alanlarında temel akademik eğitim kurgusu."
+      },
+      {
+        "period": "Odak Çalışmaları",
+        "title": "Sürdürülebilir Davranış Değişikliği ve Mevsimsel Beslenme",
+        "detail": "Katı diyet döngüleri yerine günlük yaşamla uyumlu alışkanlık oluşturma üzerine okumalar ve vaka çalışmaları."
+      },
+      {
+        "period": "Uygulama",
+        "title": "Muratpaşa, Antalya & Online Danışmanlık",
+        "detail": "Antalya'da yüz yüze görüşmeler ve şehir dışı veya yoğun tempolu danışanlar için çevrim içi seans akışı."
+      }
+    ],
+    "areasHeading": "Çalışma alanları",
+    "areas": [
+      "Yetişkinlerde sürdürülebilir kilo yönetimi",
+      "Gebelik ve emzirme döneminde beslenme rehberliği",
+      "Okul öncesi ve okul çağı çocuk beslenmesi",
+      "Mevsimsel ve dengeli mutfak planlaması"
+    ],
+    "cta": "Hizmet detaylarını incele"
+  },
+  "services": {
+    "stamp": "Hizmetler · Bilgilendirme",
+    "title": "Her yaşam dönemi için sade beslenme rehberliği",
+    "subtitle": "Hizmet kapsamı kişiye özel değerlendirme ile şekillenir. Web sitemizde ücret, paket veya kesin sonuç vaadi yer almaz.",
+    "marginLabel": "Ücret ve Bilgi",
+    "marginText": "Görüşme sıklığı ve ücret bilgisi için iletişim sayfasından ya da WhatsApp üzerinden ulaşabilirsiniz.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Kilo Yönetimi",
+        "summary": "Kısa süreli kısıtlamalar yerine günlük yaşam temposuna uyan, sürdürülebilir öğün alışkanlıkları geliştirmeye odaklanır.",
+        "points": [
+          "Mevcut beslenme günlüğünün ve uyku/hareket düzeninin birlikte incelenmesi",
+          "Dışarıda yemek, iş temposu ve sosyal yaşamla uyumlu esnek öğün kurgusu",
+          "Mevsim sebzeleri ve yerel ürünlerle pratik tabak örnekleri"
+        ],
+        "note": "Her bireyin metabolik hızı, sağlık öyküsü ve günlük rutini farklıdır; süreç kişisel hedefler çerçevesinde ilerler."
+      },
+      {
+        "number": "02",
+        "title": "Gebelik ve Emzirme Dönemi Beslenmesi",
+        "summary": "Gebeliğin her dönemine ve emzirme sürecine uygun, annenin ve bebeğin gereksinimlerini gözeten bilgilendirici takip.",
+        "points": [
+          "Trimesterlara göre değişen iştah ve öğün ritmine uyum sağlama",
+          "Gıda güvenliği ve mutfak hijyeni konusunda pratik hatırlatmalar",
+          "Emzirme döneminde yeterli sıvı ve dengeli besin çeşitliliği planlaması"
+        ],
+        "note": "Bu süreçteki tüm değerlendirmeler takip eden hekiminizin önerileriyle paralel yürütülür."
+      },
+      {
+        "number": "03",
+        "title": "Çocuk Beslenmesi",
+        "summary": "Büyüme ve gelişme çağındaki çocuklar için sofrada baskı oluşturmadan sağlıklı yeme alışkanlıklarını destekler.",
+        "points": [
+          "Yaşa uygun porsiyon algısı ve ailece ortak sofra düzeni",
+          "Okul çantası ve ara öğünler için sade alternatifler",
+          "Yeni besinlere alışma sürecinde sabırlı ve baskısız yaklaşım"
+        ],
+        "note": "Çocuk değerlendirmelerinde büyüme eğrileri ve çocuk sağlığı hekimi takibi temel alınır."
+      }
+    ],
+    "ctaHeading": "Sorularınız için ilk adımı atın",
+    "ctaPrimary": "Randevu Talebi Oluştur",
+    "ctaSecondary": "Sık Sorulan Sorular"
+  },
+  "online": {
+    "stamp": "Online Danışmanlık",
+    "title": "Bulunduğunuz yerden sakin ve düzenli görüşmeler",
+    "subtitle": "Antalya dışından veya yoğun çalışma temposu nedeniyle kliniğe gelemeyenler için yapılandırılmış çevrim içi beslenme danışmanlığı.",
+    "marginLabel": "Gizlilik",
+    "marginText": "Online görüşmelerde paylaşılan bilgiler gizlilik esaslarına uygun şekilde değerlendirilir; web sitesi üzerinde hiçbir veri tutulmaz.",
+    "prepHeading": "Görüşme öncesi hazırlık ve işleyiş",
+    "prepCards": [
+      {
+        "title": "Görüşme akışı",
+        "description": "Belirlenen gün ve saatte güvenli görüntülü görüşme bağlantısı paylaşılır. Görüşme yaklaşık 45–55 dakika sürer."
+      },
+      {
+        "title": "Gerekli hazırlık",
+        "description": "Sessiz bir ortam, stabil internet bağlantısı ve varsa son dönem tahlillerinizin dijital kopyası yeterlidir."
+      },
+      {
+        "title": "Takip ve iletişim",
+        "description": "Görüşme sonrası özet notlarınız paylaşılır; belirlenen aralıklarla yeni değerlendirme oturumları planlanır."
+      }
+    ],
+    "comparisonHeading": "Yüz yüze ve online görüşme arasındaki farklar",
+    "comparisonRows": [
+      {
+        "aspect": "Görüşme süresi ve içerik",
+        "inPerson": "45–55 dk kapsamlı öykü alma ve planlama",
+        "online": "45–55 dk aynı kapsamda görüntülü değerlendirme"
+      },
+      {
+        "aspect": "Konum",
+        "inPerson": "Muratpaşa, Antalya ofis görüşmesi",
+        "online": "Evinizden veya ofisinizden görüntülü bağlantı"
+      },
+      {
+        "aspect": "Ölçüm ve takip",
+        "inPerson": "Ofis ortamında standart ölçümler yapılabilir",
+        "online": "Ev ortamında kendi ölçümleriniz ve kıyafet/enerji takibi paylaşılır"
+      }
+    ],
+    "comparisonHeaders": {
+      "aspect": "Başlık",
+      "inPerson": "Yüz Yüze (Antalya)",
+      "online": "Online Danışmanlık"
+    }
+  },
+  "blog": {
+    "stamp": "Defter / Blog",
+    "title": "Mevsim, mutfak ve günlük alışkanlıklar üzerine notlar",
+    "subtitle": "Genel bilgilendirme niteliğinde yazılar. Tıbbi tanı, tedavi veya kişiye özel reçete yerine geçmez.",
+    "readMore": "Yazıyı oku",
+    "backToList": "Tüm yazılara dön",
+    "marginHeading": "Kenar Notu",
+    "progressLabel": "Okuma ilerlemesi",
+    "disclaimer": "Bu içerik genel bilgilendirme amaçlıdır, kişisel öneri yerine geçmez.",
+    "emptyState": "Henüz yayımlanmış bir yazı bulunmuyor."
   }
 }
