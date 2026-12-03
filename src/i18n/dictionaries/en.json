@@ -1,0 +1,61 @@
+{
+  "common": {
+    "skipToContent": "Skip to main content",
+    "brandName": "Dt. Gizem Yıldız",
+    "brandRole": "Seasonal Notebook · Nutrition Consultancy",
+    "locationBadge": "Muratpaşa, Antalya · Online",
+    "nav": {
+      "home": "Home",
+      "calendar": "Seasonal Calendar",
+      "about": "About",
+      "services": "Services",
+      "online": "Online Consulting",
+      "blog": "Notebook / Blog",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "appointmentCta": "Request Appointment"
+    },
+    "languageSwitcher": {
+      "label": "Language selection",
+      "tr": "TR",
+      "en": "EN",
+      "switchToEn": "Switch to English",
+      "switchToTr": "Switch to Turkish"
+    },
+    "mobileMenu": {
+      "open": "Open navigation menu",
+      "close": "Close navigation menu"
+    },
+    "whatsapp": {
+      "floatingAriaLabel": "Contact via WhatsApp",
+      "floatingLabel": "Message on WhatsApp",
+      "defaultMessage": "Hello, I would like to request information about nutrition consultancy."
+    },
+    "footer": {
+      "aboutText": "The Seasonal Notebook concept website presenting in-person nutrition consultancy in Muratpaşa, Antalya and online sessions.",
+      "quickLinksTitle": "Sections",
+      "legalTitle": "Information",
+      "privacyLink": "Privacy & KVKK Disclosure",
+      "contactTitle": "Contact",
+      "editorLabel": "Editor / Contact:",
+      "lastUpdatedLabel": "Last updated:",
+      "conceptNotice": "This website is a concept project; Gizem Yıldız is a fictional character.",
+      "conceptNoticeOtherLang": "Bu site bir konsept çalışmasıdır; Gizem Yıldız kurgusal bir karakterdir.",
+      "copyright": "Dt. Gizem Yıldız — Seasonal Notebook Concept Project"
+    },
+    "notFound": {
+      "badge": "Page 404",
+      "title": "This notebook page could not be found",
+      "description": "The link may have moved or no longer exists. You can return to the home page or reach out via the contact page.",
+      "homeCta": "Back to Home",
+      "contactCta": "Contact"
+    }
+  },
+  "stageShell": {
+    "badge": "Seasonal Notebook · Muratpaşa, Antalya",
+    "title": "A look at eating with the seasons, from Antalya",
+    "subtitle": "Calm, evidence-informed nutrition guidance shaped around everyday rhythms and local produce.",
+    "primaryCta": "Request Appointment",
+    "secondaryCta": "Explore Seasonal Calendar"
+  }
+}

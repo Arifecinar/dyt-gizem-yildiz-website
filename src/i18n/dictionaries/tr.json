@@ -1,0 +1,61 @@
+{
+  "common": {
+    "skipToContent": "İçeriğe geç",
+    "brandName": "Dyt. Gizem Yıldız",
+    "brandRole": "Mevsim Defteri · Beslenme Danışmanlığı",
+    "locationBadge": "Muratpaşa, Antalya · Online",
+    "nav": {
+      "home": "Ana Sayfa",
+      "calendar": "Mevsim Takvimi",
+      "about": "Hakkımda",
+      "services": "Hizmetler",
+      "online": "Online Danışmanlık",
+      "blog": "Defter / Blog",
+      "faq": "SSS",
+      "contact": "İletişim",
+      "appointmentCta": "Randevu Talebi"
+    },
+    "languageSwitcher": {
+      "label": "Dil seçimi",
+      "tr": "TR",
+      "en": "EN",
+      "switchToEn": "İngilizceye geç",
+      "switchToTr": "Türkçeye geç"
+    },
+    "mobileMenu": {
+      "open": "Menüyü aç",
+      "close": "Menüyü kapat"
+    },
+    "whatsapp": {
+      "floatingAriaLabel": "WhatsApp üzerinden iletişime geç",
+      "floatingLabel": "WhatsApp'tan yaz",
+      "defaultMessage": "Merhaba, beslenme danışmanlığı hakkında bilgi almak istiyorum."
+    },
+    "footer": {
+      "aboutText": "Antalya Muratpaşa'da yüz yüze ve Türkiye genelinde online beslenme danışmanlığı üzerine hazırlanmış Mevsim Defteri konsept web sitesi.",
+      "quickLinksTitle": "Defter Bölümleri",
+      "legalTitle": "Bilgilendirme",
+      "privacyLink": "KVKK Aydınlatma Metni ve Gizlilik",
+      "contactTitle": "İletişim",
+      "editorLabel": "Editör / İletişim:",
+      "lastUpdatedLabel": "Son güncelleme:",
+      "conceptNotice": "Bu site bir konsept çalışmasıdır; Gizem Yıldız kurgusal bir karakterdir.",
+      "conceptNoticeOtherLang": "This website is a concept project; Gizem Yıldız is a fictional character.",
+      "copyright": "Dyt. Gizem Yıldız — Mevsim Defteri Konsept Projesi"
+    },
+    "notFound": {
+      "badge": "Sayfa 404",
+      "title": "Bu defter sayfası henüz yazılmamış",
+      "description": "Aradığınız bağlantı taşınmış veya kaldırılmış olabilir. Ana sayfaya dönebilir ya da iletişim sayfasından bize ulaşabilirsiniz.",
+      "homeCta": "Ana Sayfaya Dön",
+      "contactCta": "İletişime Geç"
+    }
+  },
+  "stageShell": {
+    "badge": "Mevsim Defteri · Antalya Muratpaşa",
+    "title": "Mevsimle beslenmeye Antalya'dan bakış",
+    "subtitle": "Sakin, bilimsel temelli ve günlük yaşamın akışına saygılı beslenme danışmanlığı notları.",
+    "primaryCta": "Randevu Talebi",
+    "secondaryCta": "Mevsim Takvimini Gör"
+  }
+}
