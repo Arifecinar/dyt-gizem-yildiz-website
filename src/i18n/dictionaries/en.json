@@ -304,5 +304,108 @@
     "progressLabel": "Reading progress",
     "disclaimer": "This content is for general informational purposes and does not replace personalized guidance.",
     "emptyState": "No articles have been published yet."
+  },
+  "faq": {
+    "stamp": "Frequently Asked Questions",
+    "title": "Common questions about consultations and process",
+    "subtitle": "Clear, calm answers to questions frequently asked before scheduling an initial session.",
+    "marginLabel": "Still have a question?",
+    "marginText": "Feel free to leave a short note on the contact page or write via WhatsApp for any additional questions.",
+    "ctaLabel": "Contact & Appointment Request",
+    "items": [
+      {
+        "question": "How does the first consultation work and how long is it?",
+        "answer": "An initial consultation typically lasts 45–55 minutes. Together we review your everyday eating habits, work or school rhythm, sleep hours, and any recent clinical blood work ordered by your doctor."
+      },
+      {
+        "question": "What should I prepare before my first appointment?",
+        "answer": "No strict preparation is needed. Jotting down roughly what you eat over 2–3 ordinary days and bringing any recent physician-ordered lab tests is helpful."
+      },
+      {
+        "question": "How do online sessions take place?",
+        "answer": "A private video call link is shared for your agreed time slot. The flow, depth, and duration are identical to an in-person consultation."
+      },
+      {
+        "question": "Where can I find session fees or package details?",
+        "answer": "Following healthcare informational guidelines, fee schedules and promotional packages are not published on this website. Please contact us for details."
+      },
+      {
+        "question": "How do I submit an appointment request?",
+        "answer": "When you fill out the request form on the contact page, your details are formatted on your own device into a structured WhatsApp message without being stored on any server."
+      },
+      {
+        "question": "Is the information I share kept private?",
+        "answer": "Yes. This website does not save form entries or personal data on a server. Your request is sent directly via WhatsApp only when you choose to send it, and consultation details are treated confidentially."
+      },
+      {
+        "question": "How often are follow-up sessions scheduled?",
+        "answer": "Follow-up timing depends on your personal schedule and preference; there is no mandatory cadence or fixed package template."
+      },
+      {
+        "question": "What is the purpose of the Seasonal Calendar?",
+        "answer": "It serves as a general reference distinguishing Antalya's open-field harvest peaks from year-round greenhouse production."
+      },
+      {
+        "question": "How are pregnancy or child nutrition sessions approached?",
+        "answer": "Pregnancy and pediatric guidance is always coordinated around your obstetrician's or pediatrician's clinical care and adapted calmly to your family kitchen."
+      }
+    ]
+  },
+  "contact": {
+    "stamp": "Contact · Appointment Request",
+    "title": "Send an appointment request",
+    "subtitle": "Share your preferred day and time for an in-person visit in Muratpaşa, Antalya or an online video consultation.",
+    "infoHeading": "Contact Details",
+    "addressLabel": "Address (No embedded map)",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Availability",
+    "hoursValue": "Weekdays and Saturdays by appointment",
+    "placeholderNote": "Note: The phone number, address, and email shown here are illustrative placeholders for this concept project.",
+    "form": {
+      "heading": "Appointment Request Form",
+      "intro": "Your details are never sent to a server; submitting prepares a clean WhatsApp message directly on your device.",
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "e.g. Jane Doe",
+      "phoneLabel": "Phone (optional)",
+      "phonePlaceholder": "+90 5XX XXX XX XX",
+      "sessionTypeLabel": "Consultation Type",
+      "sessionInPerson": "In-person (Muratpaşa, Antalya)",
+      "sessionOnline": "Online (Video call)",
+      "preferredDayLabel": "Preferred Day",
+      "preferredDayPlaceholder": "e.g. Tuesday or weekday afternoons",
+      "preferredTimeLabel": "Preferred Time Window",
+      "timeOptions": {
+        "morning": "Morning (09:30 – 12:00)",
+        "midday": "Midday (12:00 – 15:30)",
+        "evening": "Late afternoon (15:30 – 18:30)"
+      },
+      "noteLabel": "Short Note (optional)",
+      "notePlaceholder": "Topic or scheduling preference",
+      "healthWarning": "Please do not include health details such as conditions or medications in this form; you can share them during your first consultation.",
+      "consentPrefix": "I have read and acknowledge the ",
+      "consentLinkText": "Privacy & KVKK Disclosure",
+      "submitLabel": "Send Request via WhatsApp",
+      "readyHeading": "Your WhatsApp message is ready",
+      "readyDescription": "If WhatsApp did not open in a new tab automatically, use the link below to send your formatted request.",
+      "openWhatsAppLink": "Open Message in WhatsApp",
+      "errors": {
+        "fullNameRequired": "Please enter your full name.",
+        "fullNameShort": "Please enter at least 2 characters for your name.",
+        "phoneInvalid": "If you enter a phone number, please provide a valid format.",
+        "dayRequired": "Please indicate your preferred day or availability.",
+        "consentRequired": "Please confirm that you have read the Privacy & KVKK Disclosure."
+      },
+      "messageTemplate": {
+        "header": "Hello, I would like to request an appointment.",
+        "name": "Full Name",
+        "phone": "Phone",
+        "notProvided": "Not provided",
+        "type": "Session Type",
+        "day": "Preferred Day",
+        "time": "Time Window",
+        "note": "Note"
+      }
+    }
   }
 }

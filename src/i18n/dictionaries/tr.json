@@ -304,5 +304,108 @@
     "progressLabel": "Okuma ilerlemesi",
     "disclaimer": "Bu içerik genel bilgilendirme amaçlıdır, kişisel öneri yerine geçmez.",
     "emptyState": "Henüz yayımlanmış bir yazı bulunmuyor."
+  },
+  "faq": {
+    "stamp": "Sık Sorulan Sorular",
+    "title": "Görüşmeler ve süreç hakkında merak edilenler",
+    "subtitle": "İlk randevu öncesinde sıkça sorulan sorulara sakin ve net yanıtlar.",
+    "marginLabel": "Yanıt Bulamadınız mı?",
+    "marginText": "Aklınızdaki diğer sorular için iletişim sayfasından kısa bir not bırakabilir veya WhatsApp üzerinden yazabilirsiniz.",
+    "ctaLabel": "İletişim ve Randevu Talebi",
+    "items": [
+      {
+        "question": "İlk görüşme nasıl geçer ve ne kadar sürer?",
+        "answer": "İlk değerlendirme görüşmesi yaklaşık 45–55 dakika sürer. Mevcut beslenme alışkanlıklarınız, günlük çalışma veya okul düzeniniz, uyku saatleriniz ve varsa hekim tarafından istenmiş güncel kan tahlilleriniz birlikte değerlendirilir."
+      },
+      {
+        "question": "Görüşme öncesi hangi hazırlıkları yapmalıyım?",
+        "answer": "Özel bir hazırlık gerekmez. Görüşmeden önceki 2–3 günde neler yediğinizi kabaca not etmeniz ve son aylarda yapılmış tahlilleriniz varsa yanınızda bulundurmanız yeterlidir."
+      },
+      {
+        "question": "Online görüşme nasıl yapılır?",
+        "answer": "Kararlaştırılan gün ve saatte görüntülü görüşme bağlantısı paylaşılır. Görüşme kapsamı ve süresi yüz yüze görüşmeyle aynıdır."
+      },
+      {
+        "question": "Ücret ve danışmanlık paketleri hakkında nasıl bilgi alabilirim?",
+        "answer": "Sağlık alanında bilgilendirme ilkeleri doğrultusunda sitemizde ücret veya paket bilgisi yer almamaktadır. Bilgi için iletişime geçebilirsiniz."
+      },
+      {
+        "question": "Randevu talebini nasıl oluşturabilirim?",
+        "answer": "İletişim sayfasındaki randevu talebi formunu doldurduğunuzda bilgileriniz cihazınızda düzenli bir WhatsApp mesajına dönüştürülür; formu sunucuya kaydetmeden doğrudan WhatsApp üzerinden gönderebilirsiniz."
+      },
+      {
+        "question": "Paylaştığım bilgiler gizli kalıyor mu?",
+        "answer": "Evet. Bu web sitesi sunucuda hiçbir kişisel veri veya form kaydı tutmaz. Randevu talebi yalnızca sizin onayınızla WhatsApp üzerinden iletilir; görüşme içerikleri gizlilik ilkeleri çerçevesinde korunur."
+      },
+      {
+        "question": "Takip görüşmeleri ne sıklıkla planlanır?",
+        "answer": "Takip sıklığı kişisel ihtiyaca ve yaşam temponuza göre belirlenir; zorunlu bir sıklık ya da sabit program kalıbı uygulanmaz."
+      },
+      {
+        "question": "Mevsim takvimi ne amaçla hazırlanmıştır?",
+        "answer": "Antalya'da açık tarla hasadı ile yıl boyu süren sera üretimini ayırt etmeye yardımcı olmak amacıyla hazırlanmış genel bir bilgilendirme rehberidir."
+      },
+      {
+        "question": "Gebelik veya çocuk beslenmesi görüşmeleri nasıl ilerler?",
+        "answer": "Gebelik ve çocuk beslenmesi süreçleri, takip eden kadın doğum veya çocuk sağlığı hekiminin klinik değerlendirmeleri esas alınarak günlük sofra düzenine uyumlu şekilde planlanır."
+      }
+    ]
+  },
+  "contact": {
+    "stamp": "İletişim · Randevu Talebi",
+    "title": "Görüşme talebi oluşturun",
+    "subtitle": "Muratpaşa, Antalya'da yüz yüze ya da bulunduğunuz yerden online görüşme için uygun gün ve saat tercihinizi paylaşabilirsiniz.",
+    "infoHeading": "İletişim Bilgileri",
+    "addressLabel": "Adres (Harita kullanılmamaktadır)",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "hoursLabel": "Görüşme Düzeni",
+    "hoursValue": "Hafta içi ve cumartesi günleri randevu ile",
+    "placeholderNote": "Not: Bu sitedeki telefon, adres ve iletişim bilgileri konsept çalışma kapsamında yer tutucu olarak paylaşılmıştır.",
+    "form": {
+      "heading": "Randevu Talebi Formu",
+      "intro": "Formdaki bilgiler hiçbir sunucuya gönderilmez; gönder butonuna bastığınızda düzenli bir WhatsApp mesajı oluşturulur.",
+      "fullNameLabel": "Ad Soyad",
+      "fullNamePlaceholder": "Örn. Ayşe Demir",
+      "phoneLabel": "Telefon (isteğe bağlı)",
+      "phonePlaceholder": "+90 5XX XXX XX XX",
+      "sessionTypeLabel": "Görüşme Türü",
+      "sessionInPerson": "Yüz yüze (Muratpaşa, Antalya)",
+      "sessionOnline": "Online (Görüntülü)",
+      "preferredDayLabel": "Tercih Edilen Gün",
+      "preferredDayPlaceholder": "Örn. Salı veya hafta içi öğleden sonra",
+      "preferredTimeLabel": "Tercih Edilen Saat Aralığı",
+      "timeOptions": {
+        "morning": "Sabah (09:30 – 12:00)",
+        "midday": "Öğle (12:00 – 15:30)",
+        "evening": "Akşamüstü (15:30 – 18:30)"
+      },
+      "noteLabel": "Kısa Not (isteğe bağlı)",
+      "notePlaceholder": "Görüşmek istediğiniz konu veya uygunluk notu",
+      "healthWarning": "Lütfen hastalık, ilaç gibi sağlık bilgilerinizi bu forma yazmayın; bunları ilk görüşmede paylaşabilirsiniz.",
+      "consentPrefix": "Okudum ve onaylıyorum: ",
+      "consentLinkText": "KVKK Aydınlatma Metni ve Gizlilik Politikası",
+      "submitLabel": "WhatsApp ile Talep Gönder",
+      "readyHeading": "WhatsApp mesajınız hazırlandı",
+      "readyDescription": "WhatsApp yeni sekmede açılmadıysa aşağıdaki bağlantıyı kullanarak mesajınızı doğrudan iletebilirsiniz.",
+      "openWhatsAppLink": "WhatsApp'ta Mesajı Aç",
+      "errors": {
+        "fullNameRequired": "Lütfen adınızı ve soyadınızı yazın.",
+        "fullNameShort": "Lütfen en az 2 karakterlik geçerli bir ad soyad girin.",
+        "phoneInvalid": "Telefon numarası girdiyseniz lütfen geçerli bir numara yazın.",
+        "dayRequired": "Lütfen tercih ettiğiniz günü veya gün aralığını belirtin.",
+        "consentRequired": "Devam etmek için Aydınlatma Metni onay kutusunu işaretlemeniz gerekir."
+      },
+      "messageTemplate": {
+        "header": "Merhaba, randevu talebi oluşturmak istiyorum.",
+        "name": "Ad Soyad",
+        "phone": "Telefon",
+        "notProvided": "Belirtilmedi",
+        "type": "Görüşme Türü",
+        "day": "Tercih Edilen Gün",
+        "time": "Saat Aralığı",
+        "note": "Not"
+      }
+    }
   }
 }
